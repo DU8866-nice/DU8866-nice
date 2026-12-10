@@ -1,12 +1,38 @@
 <!-- README.md 由 scripts/update.py 根据本模板生成，每周自动刷新。请改模板，不要直接改 README.md。 -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="James Du · 把难懂的东西，做成能动手玩的小实验 · Interactive explainers, awesome lists and open-source fixes" src="assets/banner-light.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="James Du · Interactive Explainers · Awesome Lists · Open-source Fixes">
+</p>
 
-我做三类东西：**能在浏览器里动手玩的中文互动教程**，**有人在用的 awesome 清单**，以及**给开源项目修 bug**，多数是国际化和无障碍问题。
+<p align="center">
+  <img src="assets/typing.svg" width="620" alt="把难懂的东西，做成能动手玩的小实验 / Hands-on explainers you can drag, play and break">
+</p>
 
-I build hands-on interactive explainers (in Chinese), curated awesome lists, and fix bugs in open-source projects, mostly i18n and accessibility.
+<p align="center">
+  <a href="https://github.com/DU8866-nice?tab=followers"><img src="https://img.shields.io/github/followers/DU8866-nice?style=for-the-badge&logo=github&label=Followers&labelColor=24292f&color=7c6cf2" alt="Followers"></a>
+  <a href="https://github.com/DU8866-nice?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/DU8866-nice?style=for-the-badge&logo=github&label=Total%20stars&labelColor=24292f&color=e2649a" alt="Total stars"></a>
+  <a href="#contributions"><img src="https://img.shields.io/badge/Merged%20PRs-13-f6a35b?style=for-the-badge&logo=git&logoColor=white&labelColor=24292f" alt="Merged PRs: 13"></a>
+  <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=for-the-badge&color=0ea5e9&label=Profile+views" alt="Profile views">
+</p>
+
+## 👋 关于我 · About Me
+
+- 🎛️ 做**中文互动教程**：把信号与系统、大模型、智能体、声音合成做成能拖动、能弹、能改参数的网页实验
+- 📚 维护 **8 个 awesome 清单**，从 AI 短剧工具到数学建模、边玩边学
+- 🤝 给开源项目修 bug：**13 个 PR** 已合并进 AFFiNE、docling、Pillow 等 **9 个项目**，多数是国际化和无障碍问题
+- 🧰 写给 Claude Code、Codex 等编程助手用的 Agent Skills
+- 💬 中文、English 都可以，欢迎提 issue 和 PR
+
+I build hands-on interactive explainers (in Chinese), curate awesome lists, and fix bugs in open-source projects, mostly i18n and accessibility.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Web%20Audio-555?style=flat-square" alt="Web Audio">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
 
 ## 🎛️ 动手玩系列 · Explorables
 
@@ -67,6 +93,8 @@ I build hands-on interactive explainers (in Chinese), curated awesome lists, and
 - [**xungen**](https://github.com/DU8866-nice/xungen)：寻根，让 AI 帮你整理族谱、换算年号干支、查移民档案
 - [**lurescan**](https://github.com/DU8866-nice/lurescan)：运行之前，先分辨一个 GitHub 仓库是不是伪装的恶意软件诱饵
 - [**leanstat**](https://github.com/DU8866-nice/leanstat)：给 Lean 4 证明项目统计代码量的 cloc
+
+<a id="contributions"></a>
 
 ## 🤝 开源贡献 · Open-source contributions
 

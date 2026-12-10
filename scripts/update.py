@@ -74,7 +74,9 @@ def main():
                f"{len(merged)} merged pull requests in {len(by_repo)} projects, {open_count} more in review.")
     out = (out.replace("{{contrib_summary}}", summary)
               .replace("{{contrib_table}}", "\n".join(rows))
-              .replace("{{updated}}", dt.date.today().isoformat()))
+              .replace("{{updated}}", dt.date.today().isoformat())
+              .replace("{{merged}}", str(len(merged)))
+              .replace("{{projects}}", str(len(by_repo))))
     (ROOT / "README.md").write_text(out, encoding="utf-8")
     print(f"README.md: {len(merged)} merged PRs in {len(by_repo)} projects, {open_count} open")
 
