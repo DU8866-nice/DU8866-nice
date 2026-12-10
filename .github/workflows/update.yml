@@ -1,0 +1,31 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: "41 21 * * 0"   # Monday 08:41 in Sydney (summer time)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["README.template.md", "scripts/update.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/update.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: refresh stars and contributions"
+          git push
