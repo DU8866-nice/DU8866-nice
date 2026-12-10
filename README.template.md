@@ -15,13 +15,13 @@ I build hands-on interactive explainers (in Chinese), curated awesome lists, and
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://du8866-nice.github.io/dive-into-signals/"><img src="https://raw.githubusercontent.com/DU8866-nice/dive-into-signals/main/docs/fourier.gif" alt="傅里叶级数实验：用正弦波逐项逼近方波"></a>
+<a href="https://du8866-nice.github.io/dive-into-signals/"><img src="assets/cards/signals.gif" alt="傅里叶级数实验：用正弦波逐项逼近方波"></a>
 <br><b><a href="https://du8866-nice.github.io/dive-into-signals/">动手学信号与系统</a></b>
 <br>傅里叶、卷积、采样与混叠、DFT、零极点、调幅 · 7 个实验
 <br><sub><a href="https://github.com/DU8866-nice/dive-into-signals">源码</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://du8866-nice.github.io/llm-explorables/"><img src="https://raw.githubusercontent.com/DU8866-nice/llm-explorables/main/docs/tokenizer.gif" alt="分词实验：一句话被切成 token 的过程"></a>
+<a href="https://du8866-nice.github.io/llm-explorables/"><img src="assets/cards/llm.gif" alt="分词实验：一句话被切成 token 的过程"></a>
 <br><b><a href="https://du8866-nice.github.io/llm-explorables/">动手玩大模型</a></b>
 <br>分词、采样温度、注意力、RoPE、KV Cache、LoRA · 6 个实验
 <br><sub><a href="https://github.com/DU8866-nice/llm-explorables">源码</a></sub>
@@ -29,13 +29,13 @@ I build hands-on interactive explainers (in Chinese), curated awesome lists, and
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://du8866-nice.github.io/agent-explorables/"><img src="https://raw.githubusercontent.com/DU8866-nice/agent-explorables/main/docs/context.png" alt="上下文压缩实验：对话变长时 token 怎么增长"></a>
+<a href="https://du8866-nice.github.io/agent-explorables/"><img src="assets/cards/agent.png" alt="智能体成本实验：每一步发送的 token 和累计花费"></a>
 <br><b><a href="https://du8866-nice.github.io/agent-explorables/">动手玩智能体</a></b>
 <br>token 成本、上下文压缩、RAG 分块、MMR、pass@k · 5 个实验
 <br><sub><a href="https://github.com/DU8866-nice/agent-explorables">源码</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://du8866-nice.github.io/sound-explorables/"><img src="https://raw.githubusercontent.com/DU8866-nice/sound-explorables/main/docs/filter.gif" alt="滤波器实验：截止频率扫过锯齿波的谐波"></a>
+<a href="https://du8866-nice.github.io/sound-explorables/"><img src="assets/cards/sound.gif" alt="滤波器实验：截止频率扫过锯齿波的谐波"></a>
 <br><b><a href="https://du8866-nice.github.io/sound-explorables/">动手玩声音</a></b>
 <br>波形与音色、ADSR、滤波器、平均律、鼓机音序器 · 5 个实验
 <br><sub><a href="https://github.com/DU8866-nice/sound-explorables">源码</a></sub>
