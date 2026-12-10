@@ -3,8 +3,8 @@
 
 | 🎛️ 互动教程 | 📚 Awesome 清单 | 🤝 开源修 bug |
 | :-- | :-- | :-- |
-| **4 个系列 · 23 个实验** | **8 个清单** | **13 个 PR · 9 个项目** |
-| 信号与系统、大模型、智能体、声音合成，拖一拖、弹一弹就懂 | AI 短剧工具、数学建模、边玩边学，持续维护 | 主要修国际化和无障碍：AFFiNE、docling、Pillow…… |
+| **4 个系列 · 23 个实验** | **9 个清单** | **13 个 PR · 9 个项目** |
+| 信号与系统、大模型、智能体、声音合成，拖一拖、弹一弹就懂 | AI 短剧工具、数学建模、AI 写证明、边玩边学，持续维护 | 主要修国际化和无障碍：AFFiNE、docling、Pillow…… |
 
 I build hands-on interactive explainers (in Chinese), curate awesome lists, and fix bugs in open-source projects, mostly i18n and accessibility. 中文、English 都可以，欢迎提 issue 和 PR。
 
@@ -49,6 +49,7 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 | --- | --- | --: |
 | [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | AI 短剧、漫剧的开源工具：剧本、分镜、角色一致性、视频生成、配音 | 43 |
 | [awesome-math-modeling](https://github.com/DU8866-nice/awesome-math-modeling) | 数学建模竞赛的 AI 工具、模板、算法和各赛事 AI 使用规定 | 16 |
+| [awesome-ai-lean](https://github.com/DU8866-nice/awesome-ai-lean) | 用 AI 写 Lean 形式化证明：MCP 和技能、开源证明模型、基准 |  |
 | [awesome-play-to-learn](https://github.com/DU8866-nice/awesome-play-to-learn) | 能动手玩的学习资源：互动讲解、学习游戏、科学仿真 |  |
 | [awesome-phone-agents](https://github.com/DU8866-nice/awesome-phone-agents) | 替你操作安卓和 iPhone 的手机 AI 智能体 | 4 |
 | [awesome-ai-transcription](https://github.com/DU8866-nice/awesome-ai-transcription) | 实时字幕、同传、会议纪要、语音转文字 |  |
