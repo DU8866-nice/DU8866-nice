@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["README.template.md", "scripts/update.py"]
+    paths: ["README.template.md", "scripts/update.py", "scripts/banner.py"]
 
 permissions:
   contents: write

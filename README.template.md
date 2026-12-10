@@ -1,38 +1,12 @@
 <!-- README.md 由 scripts/update.py 根据本模板生成，每周自动刷新。请改模板，不要直接改 README.md。 -->
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="James Du · Interactive Explainers · Awesome Lists · Open-source Fixes">
-</p>
+<img src="assets/scope.svg" width="100%" alt="James Du · @DU8866-nice · {{merged}} merged PRs in {{projects}} projects · 把难懂的东西，做成能动手玩的小实验">
 
-<p align="center">
-  <img src="assets/typing.svg" width="620" alt="把难懂的东西，做成能动手玩的小实验 / Hands-on explainers you can drag, play and break">
-</p>
+| 🎛️ 互动教程 | 📚 Awesome 清单 | 🤝 开源修 bug |
+| :-- | :-- | :-- |
+| **4 个系列 · 23 个实验** | **8 个清单** | **{{merged}} 个 PR · {{projects}} 个项目** |
+| 信号与系统、大模型、智能体、声音合成，拖一拖、弹一弹就懂 | AI 短剧工具、数学建模、边玩边学，持续维护 | 主要修国际化和无障碍：AFFiNE、docling、Pillow…… |
 
-<p align="center">
-  <a href="https://github.com/DU8866-nice?tab=followers"><img src="https://img.shields.io/github/followers/DU8866-nice?style=for-the-badge&logo=github&label=Followers&labelColor=24292f&color=7c6cf2" alt="Followers"></a>
-  <a href="https://github.com/DU8866-nice?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/DU8866-nice?style=for-the-badge&logo=github&label=Stars&labelColor=24292f&color=e2649a" alt="Total stars"></a>
-  <a href="#contributions"><img src="https://img.shields.io/badge/Merged%20PRs-{{merged}}-f6a35b?style=for-the-badge&logo=git&logoColor=white&labelColor=24292f" alt="Merged PRs: {{merged}}"></a>
-  <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=for-the-badge&color=0ea5e9&label=Views" alt="Profile views">
-</p>
-
-## 👋 关于我 · About Me
-
-- 🎛️ 做**中文互动教程**：把信号与系统、大模型、智能体、声音合成做成能拖动、能弹、能改参数的网页实验
-- 📚 维护 **8 个 awesome 清单**，从 AI 短剧工具到数学建模、边玩边学
-- 🤝 给开源项目修 bug：**{{merged}} 个 PR** 已合并进 AFFiNE、docling、Pillow 等 **{{projects}} 个项目**，多数是国际化和无障碍问题
-- 🧰 写给 Claude Code、Codex 等编程助手用的 Agent Skills
-- 💬 中文、English 都可以，欢迎提 issue 和 PR
-
-I build hands-on interactive explainers (in Chinese), curate awesome lists, and fix bugs in open-source projects, mostly i18n and accessibility.
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/Web%20Audio-555?style=flat-square" alt="Web Audio">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-</p>
+I build hands-on interactive explainers (in Chinese), curate awesome lists, and fix bugs in open-source projects, mostly i18n and accessibility. 中文、English 都可以，欢迎提 issue 和 PR。
 
 ## 🎛️ 动手玩系列 · Explorables
 
@@ -102,4 +76,14 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 
 {{contrib_table}}
 
-<sub>每周自动更新 · Updated weekly · {{updated}}</sub>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Web%20Audio-555?style=flat-square" alt="Web Audio">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
+<sub>每周自动更新 · Updated weekly · {{updated}}</sub> <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=flat-square&color=4ade80&label=views" alt="Profile views" align="right">

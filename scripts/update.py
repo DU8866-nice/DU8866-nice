@@ -13,6 +13,8 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
+from banner import scope
+
 ROOT = Path(__file__).resolve().parent.parent
 USER = "DU8866-nice"
 API = "https://api.github.com"
@@ -44,6 +46,11 @@ def repo_stars(names: list[str]) -> dict[str, int]:
         for r in get(f"/search/repositories?q={urllib.parse.quote(q)}&per_page=20")["items"]:
             stars[r["full_name"].lower()] = r["stargazers_count"]
     return stars
+
+
+def own_stars() -> int:
+    data = get(f"/search/repositories?q={urllib.parse.quote(f'user:{USER} fork:false')}&per_page=100")
+    return sum(r["stargazers_count"] for r in data["items"])
 
 
 def fmt(n: int) -> str:
@@ -78,6 +85,8 @@ def main():
               .replace("{{merged}}", str(len(merged)))
               .replace("{{projects}}", str(len(by_repo))))
     (ROOT / "README.md").write_text(out, encoding="utf-8")
+    svg = scope({"merged": len(merged), "projects": len(by_repo), "stars": own_stars()})
+    (ROOT / "assets" / "scope.svg").write_text(svg, encoding="utf-8")
     print(f"README.md: {len(merged)} merged PRs in {len(by_repo)} projects, {open_count} open")
 
 
