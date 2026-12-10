@@ -9,9 +9,9 @@
 
 <p align="center">
   <a href="https://github.com/DU8866-nice?tab=followers"><img src="https://img.shields.io/github/followers/DU8866-nice?style=for-the-badge&logo=github&label=Followers&labelColor=24292f&color=7c6cf2" alt="Followers"></a>
-  <a href="https://github.com/DU8866-nice?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/DU8866-nice?style=for-the-badge&logo=github&label=Total%20stars&labelColor=24292f&color=e2649a" alt="Total stars"></a>
+  <a href="https://github.com/DU8866-nice?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/DU8866-nice?style=for-the-badge&logo=github&label=Stars&labelColor=24292f&color=e2649a" alt="Total stars"></a>
   <a href="#contributions"><img src="https://img.shields.io/badge/Merged%20PRs-13-f6a35b?style=for-the-badge&logo=git&logoColor=white&labelColor=24292f" alt="Merged PRs: 13"></a>
-  <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=for-the-badge&color=0ea5e9&label=Profile+views" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=for-the-badge&color=0ea5e9&label=Views" alt="Profile views">
 </p>
 
 ## 👋 关于我 · About Me
