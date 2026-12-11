@@ -1,9 +1,9 @@
 <!-- README.md 由 scripts/update.py 根据本模板生成，每周自动刷新。请改模板，不要直接改 README.md。 -->
-<img src="assets/scope.svg" width="100%" alt="James Du · @DU8866-nice · 13 merged PRs in 9 projects · 把难懂的东西，做成能动手玩的小实验">
+<img src="assets/scope.svg" width="100%" alt="James Du · @DU8866-nice · 14 merged PRs in 9 projects · 把难懂的东西，做成能动手玩的小实验">
 
 | 🎛️ 互动教程 | 📚 Awesome 清单 | 🤝 开源修 bug |
 | :-- | :-- | :-- |
-| **4 个系列 · 23 个实验** | **9 个清单** | **13 个 PR · 9 个项目** |
+| **4 个系列 · 23 个实验** | **10 个清单** | **14 个 PR · 9 个项目** |
 | 信号与系统、大模型、智能体、声音合成，拖一拖、弹一弹就懂 | AI 短剧工具、数学建模、AI 写证明、边玩边学，持续维护 | 主要修国际化和无障碍：AFFiNE、docling、Pillow…… |
 
 I build hands-on interactive explainers (in Chinese), curate awesome lists, and fix bugs in open-source projects, mostly i18n and accessibility. 中文、English 都可以，欢迎提 issue 和 PR。
@@ -47,8 +47,9 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 
 | 清单 | 收录什么 | ⭐ |
 | --- | --- | --: |
-| [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | AI 短剧、漫剧的开源工具：剧本、分镜、角色一致性、视频生成、配音 | 43 |
+| [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | AI 短剧、漫剧的开源工具：剧本、分镜、角色一致性、视频生成、配音 | 45 |
 | [awesome-math-modeling](https://github.com/DU8866-nice/awesome-math-modeling) | 数学建模竞赛的 AI 工具、模板、算法和各赛事 AI 使用规定 | 16 |
+| [awesome-ai-3d](https://github.com/DU8866-nice/awesome-ai-3d) | 让 AI 做 3D：建模引擎、Blender 和游戏引擎 MCP、文字生成 CAD、3D 打印、图生 3D |  |
 | [awesome-ai-lean](https://github.com/DU8866-nice/awesome-ai-lean) | 用 AI 写 Lean 形式化证明：MCP 和技能、开源证明模型、基准 |  |
 | [awesome-play-to-learn](https://github.com/DU8866-nice/awesome-play-to-learn) | 能动手玩的学习资源：互动讲解、学习游戏、科学仿真 |  |
 | [awesome-phone-agents](https://github.com/DU8866-nice/awesome-phone-agents) | 替你操作安卓和 iPhone 的手机 AI 智能体 | 4 |
@@ -73,9 +74,9 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 
 ## 🤝 开源贡献 · Open-source contributions
 
-在 **9 个项目**里合并了 **13 个 PR**，另有 12 个在审核中。
+在 **9 个项目**里合并了 **14 个 PR**，另有 12 个在审核中。
 
-13 merged pull requests in 9 projects, 12 more in review.
+14 merged pull requests in 9 projects, 12 more in review.
 
 | 项目 · Project | ⭐ | 合并的 PR · Merged | 最近一个 · Latest |
 | --- | --: | --- | --- |
@@ -83,7 +84,7 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 | [docling-project/docling](https://github.com/docling-project/docling) | 71.8k | [#5115](https://github.com/docling-project/docling/pull/5115) | fix(asciidoc): turn links in paragraphs into hyperlinks |
 | [usememos/memos](https://github.com/usememos/memos) | 65k | [#6676](https://github.com/usememos/memos/pull/6676) [#6651](https://github.com/usememos/memos/pull/6651) | fix(web): translate the user dialog title and Quick Find search as whole phrases |
 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 54.3k | [#25474](https://github.com/CherryHQ/cherry-studio/pull/25474) | fix(i18n): add the Russian few and many plural forms |
-| [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 45.7k | [#6177](https://github.com/ColorlibHQ/AdminLTE/pull/6177) | fix(a11y): name icon-only controls and the timeline video |
+| [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 45.7k | [#6185](https://github.com/ColorlibHQ/AdminLTE/pull/6185) [#6177](https://github.com/ColorlibHQ/AdminLTE/pull/6177) | fix(a11y): add chat, mailbox read and timeline to the axe check |
 | [joke2k/faker](https://github.com/joke2k/faker) | 19.5k | [#2513](https://github.com/joke2k/faker/pull/2513) | Add current mobile prefixes to zh_CN phone numbers |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15.6k | [#4247](https://github.com/faker-js/faker/pull/4247) [#4233](https://github.com/faker-js/faker/pull/4233) | fix(locale): use valid area codes and mobile prefixes for zh_CN phone numbers |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) | 14.1k | [#10374](https://github.com/python-pillow/Pillow/pull/10374) | Do not treat trailing whitespace as text that did not fit when wrapping |
@@ -99,4 +100,4 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
-<sub>每周自动更新 · Updated weekly · 2026-12-10</sub> <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=flat-square&color=4ade80&label=views" alt="Profile views" align="right">
+<sub>每周自动更新 · Updated weekly · 2026-12-11</sub> <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=flat-square&color=4ade80&label=views" alt="Profile views" align="right">
