@@ -43,6 +43,10 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 </tr>
 </table>
 
+## 🌏 网站
+
+- [**那边在招**](https://github.com/DU8866-nice/nabian-zaizhao)：用中文看国外在招的工作，标出哪些收境外求职者，每天自动更新，国内手机能直接打开 · [打开网站](https://r5kmv5sk.htmltoweb.link)
+
 ## 📚 Awesome 清单
 
 | 清单 | 收录什么 | ⭐ |
