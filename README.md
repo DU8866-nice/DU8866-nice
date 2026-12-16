@@ -51,15 +51,15 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 
 | 清单 | 收录什么 | ⭐ |
 | --- | --- | --: |
-| [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | AI 短剧、漫剧的开源工具：剧本、分镜、角色一致性、视频生成、配音 | 51 |
+| [awesome-ai-drama](https://github.com/DU8866-nice/awesome-ai-drama) | AI 短剧、漫剧的开源工具：剧本、分镜、角色一致性、视频生成、配音 | 53 |
 | [awesome-math-modeling](https://github.com/DU8866-nice/awesome-math-modeling) | 数学建模竞赛的 AI 工具、模板、算法和各赛事 AI 使用规定 | 16 |
 | [awesome-ai-3d](https://github.com/DU8866-nice/awesome-ai-3d) | 让 AI 做 3D：建模引擎、Blender 和游戏引擎 MCP、文字生成 CAD、3D 打印、图生 3D | 1 |
 | [awesome-ai-lean](https://github.com/DU8866-nice/awesome-ai-lean) | 用 AI 写 Lean 形式化证明：MCP 和技能、开源证明模型、基准 |  |
 | [awesome-play-to-learn](https://github.com/DU8866-nice/awesome-play-to-learn) | 能动手玩的学习资源：互动讲解、学习游戏、科学仿真 | 1 |
-| [awesome-phone-agents](https://github.com/DU8866-nice/awesome-phone-agents) | 替你操作安卓和 iPhone 的手机 AI 智能体 | 5 |
+| [awesome-phone-agents](https://github.com/DU8866-nice/awesome-phone-agents) | 替你操作安卓和 iPhone 的手机 AI 智能体 | 6 |
 | [awesome-ai-transcription](https://github.com/DU8866-nice/awesome-ai-transcription) | 实时字幕、同传、会议纪要、语音转文字 |  |
 | [awesome-ai-job-search](https://github.com/DU8866-nice/awesome-ai-job-search) | 用 AI 找工作：职位搜索、简历匹配、面试准备 |  |
-| [awesome-clean-tv](https://github.com/DU8866-nice/awesome-clean-tv) | 各品牌电视去广告、换桌面和隐私设置 | 4 |
+| [awesome-clean-tv](https://github.com/DU8866-nice/awesome-clean-tv) | 各品牌电视去广告、换桌面和隐私设置 | 6 |
 | [awesome-offline-productivity](https://github.com/DU8866-nice/awesome-offline-productivity) | 断网也能用的桌面效率工具 | 2 |
 
 ## 🧰 Agent Skills 和小工具
@@ -84,12 +84,12 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
 
 | 项目 · Project | ⭐ | 合并的 PR · Merged | 最近一个 · Latest |
 | --- | --: | --- | --- |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 82.9k | [#16079](https://github.com/toeverything/AFFiNE/pull/16079) [#16011](https://github.com/toeverything/AFFiNE/pull/16011) [#15964](https://github.com/toeverything/AFFiNE/pull/15964) [#15942](https://github.com/toeverything/AFFiNE/pull/15942) | fix(i18n): add the Arabic plural forms and restore dropped markup |
-| [docling-project/docling](https://github.com/docling-project/docling) | 71.9k | [#5115](https://github.com/docling-project/docling/pull/5115) | fix(asciidoc): turn links in paragraphs into hyperlinks |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 83k | [#16079](https://github.com/toeverything/AFFiNE/pull/16079) [#16011](https://github.com/toeverything/AFFiNE/pull/16011) [#15964](https://github.com/toeverything/AFFiNE/pull/15964) [#15942](https://github.com/toeverything/AFFiNE/pull/15942) | fix(i18n): add the Arabic plural forms and restore dropped markup |
+| [docling-project/docling](https://github.com/docling-project/docling) | 72k | [#5115](https://github.com/docling-project/docling/pull/5115) | fix(asciidoc): turn links in paragraphs into hyperlinks |
 | [usememos/memos](https://github.com/usememos/memos) | 65.1k | [#6676](https://github.com/usememos/memos/pull/6676) [#6651](https://github.com/usememos/memos/pull/6651) | fix(web): translate the user dialog title and Quick Find search as whole phrases |
-| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 54.4k | [#25474](https://github.com/CherryHQ/cherry-studio/pull/25474) | fix(i18n): add the Russian few and many plural forms |
+| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 54.5k | [#25474](https://github.com/CherryHQ/cherry-studio/pull/25474) | fix(i18n): add the Russian few and many plural forms |
 | [ColorlibHQ/AdminLTE](https://github.com/ColorlibHQ/AdminLTE) | 45.7k | [#6185](https://github.com/ColorlibHQ/AdminLTE/pull/6185) [#6177](https://github.com/ColorlibHQ/AdminLTE/pull/6177) | fix(a11y): add chat, mailbox read and timeline to the axe check |
-| [joke2k/faker](https://github.com/joke2k/faker) | 19.6k | [#2513](https://github.com/joke2k/faker/pull/2513) | Add current mobile prefixes to zh_CN phone numbers |
+| [joke2k/faker](https://github.com/joke2k/faker) | 19.5k | [#2513](https://github.com/joke2k/faker/pull/2513) | Add current mobile prefixes to zh_CN phone numbers |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15.6k | [#4247](https://github.com/faker-js/faker/pull/4247) [#4233](https://github.com/faker-js/faker/pull/4233) | fix(locale): use valid area codes and mobile prefixes for zh_CN phone numbers |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) | 14.1k | [#10374](https://github.com/python-pillow/Pillow/pull/10374) | Do not treat trailing whitespace as text that did not fit when wrapping |
 | [lk-geimfari/mimesis](https://github.com/lk-geimfari/mimesis) | 4.9k | [#1756](https://github.com/lk-geimfari/mimesis/pull/1756) | fix(zh): correct mistranslated language names and academic degree |
@@ -104,4 +104,4 @@ I build hands-on interactive explainers (in Chinese), curate awesome lists, and 
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
-<sub>每周自动更新 · Updated weekly · 2026-12-14</sub> <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=flat-square&color=4ade80&label=views" alt="Profile views" align="right">
+<sub>每周自动更新 · Updated weekly · 2026-12-16</sub> <img src="https://komarev.com/ghpvc/?username=DU8866-nice&style=flat-square&color=4ade80&label=views" alt="Profile views" align="right">
